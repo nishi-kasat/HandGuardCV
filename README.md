@@ -45,8 +45,8 @@ A classical CV pipeline that:
 ## Installation
 
 ```bash
-git clone https://github.com/nishi-kasat/HandGuardCV.git
-cd HandGuardCV
+git clone https://github.com/nishi-kasat/handguard-cv.git
+cd handguard-cv
 pip install opencv-python numpy jupyter
 ```
 
